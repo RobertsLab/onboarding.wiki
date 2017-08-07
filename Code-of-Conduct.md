@@ -1,6 +1,5 @@
 # [Roberts Lab](http://faculty.washington.edu/sr320/) Code of Conduct
 
-## Lab Code of Conduct
 All members of the lab, along with visitors, are expected to agree with the following code of conduct. We will enforce this code as needed. We expect cooperation from all members to help ensuring a safe environment for everybody.
 
 ### The Quick Version
