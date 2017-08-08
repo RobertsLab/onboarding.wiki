@@ -19,4 +19,4 @@ We generally have weekly lab meetings. These can be attended in person or remote
 We also have a [Gitter](https://gitter.im/RobertsLab/Lobby) chat room. As of this posting (20170808), it is something that is rarely used, but may be useful for project-specific repo discussions in the future. Feel free to test it out!
 
 ### Slack
-We have a [Slack team](genefish.slack.com) as well. Similar to Gitter, we rarely use it, but we willing to dive into it deeper.
+We have a [Slack team](genefish.slack.com) as well. Similar to Gitter, we rarely use it, but we are willing to dive into it deeper.
