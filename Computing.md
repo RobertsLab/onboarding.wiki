@@ -12,3 +12,16 @@ You will need the following accounts in order to minimally function in the Rober
 
 - [GitHub](github.com): Needed for posting/responding to [RobertsLab/resources Issues](https://github.com/RobertsLab/resources/issues)
 - [Google](google.com): Needed for participation in the [Roberts Lab Google+ Community](https://plus.google.com/u/0/communities/113620706114893538778)
+
+## Computers
+
+Here is a link to a list of computers we have in the lab that are available for use (Google Sheet): [Roberts Lab Computers](https://docs.google.com/spreadsheets/d/1mtIITcjqZVEQtynYZFdOdx51uXTiXP7Jvvzv_SnWCDY/edit?usp=sharing)
+- The Apple Xserve computers are suitable for most tasks.
+- The Dell T5500 is dedicated for Windows-only programs.
+
+### Mox (Hyak)
+
+We have a "node" (a fancy name for a computer) in the University of Washington super-computing cluster, called Mox (formerly Hyak). This computer has 512GB of RAM. It's well-suited for resource-intensive computing, like genome assemblies and shotgun proteomics analyses.
+
+Due to the initial steep learning curve, we have a dedicated wiki to document how to use our Mox node:
+- [Mox Wiki](https://github.com/RobertsLab/hyak_mox/wiki)
