@@ -14,7 +14,7 @@ For newcomers, please read the following pages. Please read carefully, complete 
 
 5. [Communication](https://github.com/RobertsLab/resources/wiki/Communication)
 
-6. [Computing]
+6. [Computing](https://github.com/RobertsLab/resources/wiki/Computing)
 
 
  
