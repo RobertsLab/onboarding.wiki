@@ -12,7 +12,9 @@ For newcomers, please read the following pages. Please read carefully, complete 
 
 4. [Data Management](https://github.com/RobertsLab/resources/wiki/Data-Management)
 
-5. 
+5. [Communication]
+
+6. [Computing]
 
 
  
