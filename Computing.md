@@ -8,7 +8,7 @@ Below is a list of computing resources we have available, as well as some links 
 
 ## Accounts
 
-You will need the following accounts in order to minimally function in the Roberts Lab:
+You will need accounts with the following services in order to minimally function in the Roberts Lab:
 
 - [GitHub](github.com): Needed for posting/responding to [RobertsLab/resources Issues](https://github.com/RobertsLab/resources/issues)
 - [Google](google.com): Needed for participation in the [Roberts Lab Google+ Community](https://plus.google.com/u/0/communities/113620706114893538778)
