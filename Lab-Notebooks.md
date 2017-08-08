@@ -2,7 +2,7 @@ We have been using online lab notebooks since 2007 and the platforms and workflo
 
 ### Lab Notebooks
 
-A lab notebook is required of all lab members.
+An online lab notebook is required of all lab members. Entries need to be organized by date and in reverse chronological order. 
 
 #### Platforms
 
