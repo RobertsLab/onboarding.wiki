@@ -1,1 +1,0 @@
-Is this in addition to default sidebar or does it replace default sidebar?
