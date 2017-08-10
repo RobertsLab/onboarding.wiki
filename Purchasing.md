@@ -58,7 +58,8 @@ Here is the procedure for purchases.
 
 - Each row represents an order submitted to a single vendor; list all items, quantities, and catalogue numbers in a single cell for a given order.
 
-### 4. Receiving Orders
+### 4. Close GitHub Issue from Step 1.
+### 5. Receiving Orders
 
 1. Compare contents of box(es) and compare to packing slips.
 2. Sign and date all packing slips.
