@@ -34,7 +34,7 @@ Here is the procedure for purchases.
       
    2. Have Steven sign the ```Authorization``` field.
    
-   3. Email completed form to Jessica Roshan.
+   3. Email completed form to Jessica Roshan (or print and put in mailbox).
 
 - [eProcurement (Ariba)](https://ar.admin.washington.edu/AribaBuyer/uw/login.asp)
 
@@ -53,3 +53,17 @@ Here is the procedure for purchases.
 	- ProCards cannot be used for travel or meal expenses.
 	
 ### 3. Fill out [Robert Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing)
+
+- Spreadsheet is organized by date ordered.
+
+- Each row represents an order submitted to a single vendor; list all items, quantities, and catalogue numbers in a single cell for a given order.
+
+### 4. Receiving Orders
+
+1. Compare contents of box(es) and compare to packing slips.
+2. Sign and date all packing slips.
+	
+	- If no packing slip is provided, email Jessica Roshan indicating the vendor and date the items were received.
+	
+3. Put packing slips in designated main office inbox (FSH 116).
+4. Add lab storage location of item(s) to appropriate fields in [Robert Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing) <em>and</em> [Roberts Lab Inventory](https://github.com/RobertsLab/onboarding/wiki/Lab-Inventory) Google Sheets.
