@@ -47,7 +47,16 @@ Note: University of Washington preferred vendors should always be given priority
 
 - [eProcurement (Ariba)](https://ar.admin.washington.edu/AribaBuyer/uw/login.asp)
 
-	- Requires pre-authorization from Steven and the department to use. Instructions, training, and tutorials are available from [UW Procurement Services](http://finance.uw.edu/ps/).
+  1. Create requisition.
+  2. Select vendor.
+  3. Click "Buy from supplier"
+  4. Add items to cart and checkout (this returns you to eProcurement interface).
+  5. Enter title in format: yyyymmdd - vendor
+  6. Change budget number in "Line Items" section
+  7. Change commodity code in "Line Items" section to proper category for each item.
+  8. Double-check order details and press "Submit"
+
+Note: Requires pre-authorization from Steven and the department to use. Instructions, training, and tutorials are available from [UW Procurement Services](http://finance.uw.edu/ps/).
 
 - [ProCard](http://finance.uw.edu/fm/ps/how-to-buy/procurement-card)
 
