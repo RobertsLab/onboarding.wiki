@@ -45,6 +45,12 @@ The easiest and most robust means that we've found to aid in this goal is throug
 - [Review our guide for using Jupyter Notebooks](https://github.com/RobertsLab/code/wiki/Jupyter-Notebook-Guide)
 
 ### Learning & Other Resources
+#### Data Management, Reproducibility, and Collaboration
+Please be sure to read the article linked below. It is a great starting point on understanding how to properly manage and manipulate data.
+
+- [Good Enough Practices in Scientific Computing](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510)
+
+#### Learning the Basics
 If you are new to using the command line (and/or other languages like R and Python), don't worry! We all were (and still are), so we know how you feel! The links below are lessons that take you through the basics - no prior experience needed!
 
 - [Software Carpentry Introduction to The Shell (command line)](http://swcarpentry.github.io/shell-novice)
