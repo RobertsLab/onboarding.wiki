@@ -48,7 +48,7 @@ Here is the procedure for purchases.
 	
 	- Sam is the only current lab member who has a ProCard.
 	
-	- Obtaining a ProCard requires completing a []University of Washington training course](http://f2.washington.edu/fm/ps/upcoming-events).
+	- Obtaining a ProCard requires completing a [University of Washington training course](http://f2.washington.edu/fm/ps/upcoming-events).
 	
 	- ProCards cannot be used for travel or meal expenses.
 	
