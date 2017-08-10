@@ -3,10 +3,19 @@
 Here is the procedure for purchases.
 
 ### 1. Submit initial request as [GitHub Issue](https://github.com/RobertsLab/resources/issues).
-  1. Please be sure to add the "Purchasing" label to the issue
-  2. Provide link(s) to desired product(s)
-      - University of Washington preferred vendors should always be given priority (i.e. don't default to buying from Amazon.com)
-  3. Purchasing approval will be confirmed by Steven and he will provide the appropriate budget number to use
+1. Please be sure to add the "Purchasing" label to the issue
+2. Include the following
+    - Vendor
+    - Product name
+    - part number
+    - any url      
+    - budget number if known.
+
+Hint: Search [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit#gid=0) for items to identify vendors, catalog numbers, etc.
+
+Note: University of Washington preferred vendors should always be given priority (i.e. don't default to buying from Amazon.com)
+
+3. Purchasing approval will be confirmed by Steven and he will provide the appropriate budget number to use
 
 ### 2. Fill and submit appropriate form(s).
 
