@@ -10,11 +10,11 @@ For newcomers, please read the following pages. Please read carefully, complete 
 
 3. [Lab Notebooks](https://github.com/RobertsLab/onboarding/wiki/Lab-Notebooks)
 
-4. [Data Management](https://github.com/RobertsLab/resources/wiki/Data-Management)
+4. [Data Management](https://github.com/RobertsLab/onboarding/wiki/Data-Management)
 
-5. [Communication](https://github.com/RobertsLab/resources/wiki/Communication)
+5. [Communication](https://github.com/RobertsLab/onboarding/wiki/Communication)
 
-6. [Computing](https://github.com/RobertsLab/resources/wiki/Computing)
+6. [Computing](https://github.com/RobertsLab/onboarding/wiki/Computing)
 
 
  
