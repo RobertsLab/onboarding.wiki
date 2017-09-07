@@ -7,4 +7,14 @@ For newcomers, please read the following pages. Please read carefully, complete 
 1. [Code of Conduct](https://github.com/RobertsLab/onboarding/wiki/Code-of-Conduct)
 
 2. [Lab Safety](https://github.com/RobertsLab/onboarding/wiki/Lab-Safety)
+
+3. [Lab Notebooks](https://github.com/RobertsLab/onboarding/wiki/Lab-Notebooks)
+
+4. [Data Management](https://github.com/RobertsLab/onboarding/wiki/Data-Management)
+
+5. [Communication](https://github.com/RobertsLab/onboarding/wiki/Communication)
+
+6. [Computing](https://github.com/RobertsLab/onboarding/wiki/Computing)
+
+
  
