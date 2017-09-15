@@ -1,4 +1,3 @@
-# Roberts Lab Computing
 
 Using computers is an integral part of Roberts Lab activities. The majority of our projects take on some form of bioinformatics analysis and manipulation of large data sets. Although we don't perform any high level programming, you will need to become familiar with basic command line syntax.
 
