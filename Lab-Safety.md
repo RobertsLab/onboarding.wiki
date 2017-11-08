@@ -21,7 +21,7 @@ NOTE: If you will be shipping hazardous goods (i.e. dry ice and/or ethanol), ple
 
 4. Provide Sam with your UW NetID and he will add you as a user to the [UW MyChem system](https://cspc.admin.uw.edu/mychem/default.aspx) for access to the Roberts Lab chemical inventory and Safety Data Sheets (SDS).
 
-5. Review our Standard Operating Protocols (SOPs) for chemical handling and disposal: Roberts Lab SOPs()
+5. Review our Standard Operating Protocols (SOPs) for chemical handling and disposal: [Roberts Lab SOPs](https://github.com/RobertsLab/resources/wiki/Chemical-Standard-Operating-Protocols-(SOP))
 
 6. Schedule a time with Sam to tour the labs to learn the locations of phones, eye wash stations, fire extinguishers, first aid kits, emergency showers, other lab-specific points of emphasis.
 
