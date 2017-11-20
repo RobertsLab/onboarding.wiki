@@ -25,7 +25,7 @@ NOTE: If you will be shipping hazardous goods (i.e. dry ice and/or ethanol), ple
 
 6. Schedule a time with Sam to tour the labs to learn the locations of phones, eye wash stations, fire extinguishers, first aid kits, emergency showers, other lab-specific points of emphasis.
 
-7. Print the UW Roberts Lab-specific Training Checklist: [Lab-specific training checklist](https://github.com/RobertsLab/onboarding/blob/master/lab_safety_docs/template_uw_lab-specific_training_checklist.pdf)
+7. Download & print the UW Roberts Lab-specific Training Checklist: [Lab-specific training checklist](https://github.com/RobertsLab/onboarding/blob/master/lab_safety_docs/template_uw_lab-specific_training_checklist.docx?raw=true)
 
   * Check all boxes
   * Date/sign your name at the bottom of the form
