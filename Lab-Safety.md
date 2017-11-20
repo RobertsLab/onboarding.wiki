@@ -41,3 +41,5 @@ NOTE: If you will be shipping hazardous goods (i.e. dry ice and/or ethanol), ple
 [UW Online Accident Reporting System (OARS)](https://www.ehs.washington.edu/ohsoars/)
 
 [Chemical Inventory & Safety Data Sheets (MyChem)](https://cspc.admin.uw.edu/mychem/default.aspx)
+
+[Hazardous Waste Online Collection Request](https://depts.washington.edu/ehas/pubcookie/prod/mychemwaste/index.php)
