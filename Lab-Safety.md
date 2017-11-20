@@ -36,4 +36,8 @@ NOTE: If you will be shipping hazardous goods (i.e. dry ice and/or ethanol), ple
 
 [UW Environmental Health & Safety (EH&S)](https://www.ehs.washington.edu/)
 
-[University of Washington Lab Safety Manual](https://www.ehs.washington.edu/manuals/lsm/index.shtm)
+[UW Lab Safety Manual](https://www.ehs.washington.edu/manuals/lsm/index.shtm)
+
+[UW Online Accident Reporting System (OARS)](https://www.ehs.washington.edu/ohsoars/)
+
+[Chemical Inventory & Safety Data Sheets (MyChem)](https://cspc.admin.uw.edu/mychem/default.aspx)
