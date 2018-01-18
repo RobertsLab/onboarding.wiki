@@ -14,7 +14,8 @@ One way to approach is simply to to follow the instructions at https://github.co
 
 To leverage the modifications Steven has made...
 
-1) Fork his repository associated with his notebook: https://github.com/sr320/sr320.github.io
+1) Fork his repository associated with his notebook: https://github.com/sr320/sr320.github.io.   
+[Screencast](http://owl.fish.washington.edu/scaphapoda/grace/Github-noteboook.mov)
 
 2) Change the user name associated the repository name in the Settings.
 
