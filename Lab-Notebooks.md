@@ -10,7 +10,7 @@ The preferred platform is GitHub. See [Laura's Notebook](laurahspencer.github.io
 
 *Guide to creating a notebook on GitHub:* 
 
-One way to approach is simply to to follow the instructions at https://github.com/barryclark/jekyll-now. This is what are Notebooks are forks of.
+One way to approach is simply to to follow the instructions at https://github.com/barryclark/jekyll-now. This is what our Notebooks are forks of.
 
 To leverage the modifications Steven has made...
 
