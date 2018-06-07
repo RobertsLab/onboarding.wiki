@@ -36,6 +36,18 @@ To limit clutter on this page, we've assembled a list of software currently inst
 
 If you need/want any particular software installed that isn't on the list, please submit a [GitHub Issue](https://github.com/RobertsLab/resources/issues). Please consider that we prefer to use free, open-source software.
 
+### Printers
+
+- Lab printer (black & white)
+    - FTR209
+    - Add printer via IP address in your computer's settings (see [Roberts Lab Computers](https://docs.google.com/spreadsheets/d/1mtIITcjqZVEQtynYZFdOdx51uXTiXP7Jvvzv_SnWCDY/edit?usp=sharing) for IP)
+
+- Departmental printers
+    - FTR117 (black and white)
+    - FSH119 (color)
+    - [Instructions for installing software needed for SAFS printers (Windows/Mac only)](https://fish.uw.edu/intranet/overview/computing-resources/)
+
+
 ### Reproducibility
 Reproducibility is of the utmost importance to your, and the Roberts Lab, success! This means that someone (ironically, usually yourself) should be able to look at your notebook and get the same results you did by executing the same commands with the same files you used.
 
